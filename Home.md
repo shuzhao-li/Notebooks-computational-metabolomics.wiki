@@ -2,8 +2,11 @@
 ## Comments and suggestions are welcome - Please send to Shuzhao's email
 
 **Publisher**: Springer Nature
+
 **Series**: Methods in Molecular Biology
+
 **Title: Computational Methods and Data Analysis for Metabolomics**
+
 **Author deadline**: March 1, 2019
  
 The field of metabolomics is undergoing an explosive growth, due to the enormous potential of metabolomics in understanding biology and disease and in improving human health. This also creates a large gap in training on metabolomics data analysis. This book will provide a comprehensive guide to scientists, engineers and students that employ metabolomics in their work, with an emphasis on the understanding and interpretation of the data.
