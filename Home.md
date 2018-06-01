@@ -40,7 +40,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 11.  Imaging metabolomics and data processing
 
-12.  Data management and quality control
+12.  Data management, standardization and quality control
 
 
 ***
@@ -73,7 +73,6 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 20.  Overview of metabolomics data analysis and best practices
-Data standardization? QC?
 
 21.  Common tools for data science
 
