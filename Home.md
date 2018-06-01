@@ -14,7 +14,7 @@ The chapters are organized in four sections: common tools for data processing fo
 Because these specific tools will keep evolving, it is as important to publish a detailed protocol as to deliver a clear rationale. We will include in each chapter the reasoning of how methods are chosen and applied, and a few chapters to describe key concepts and principles in this field. Supplemental computer code will be made available as open source online (via GitHub), which can be continuously updated by the community.
  
  
-**Proposed Chapters:**
+**Proposed Chapters [confirmed authors]:**
 
 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
 
@@ -23,8 +23,10 @@ Because these specific tools will keep evolving, it is as important to publish a
 3.    Overview of data pre-processing in GC-MS metabolomics
 
 4.    Metabolomics data processing using XCMS
+[Paul Benton, Xavi Domingo, Gary Siuzdak]
 
 5.    Metabolomics data processing using MzMine and ADAP
+[Xiuxia Du]
 
 6.    Metabolomics data processing using OpenMS
 
@@ -46,27 +48,30 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 13.  Overview of spectral, metabolite and metabolic databases
 
-14.  NIST spectral library
+14.  NIST spectral library?? PubChem??
 
 15.  MassBank of North America
 
 16.  Metlin database
+[Carlos Guijas, Rafael Montenegro, Gary Siuzdak]
 
 17.  mzCould database
 
 18.  Human Metabolome Database
+[David Wishart]
 
 19 GNPS and molecular networking
 
 20.  Computational annotation of metabolomics data
 
-21. In silico prediction of chemical reactions and fragments
+21. In silico prediction of chemical reactions and fragments ??
 
 
 ***
 
 
 20.  Overview of metabolomics data analysis and best practices
+Data standardization? QC?
 
 21.  Common tools for data science
 
@@ -77,12 +82,14 @@ Because these specific tools will keep evolving, it is as important to publish a
 24.  Predictive modeling for metabolomics data
 
 25.  Web-based data analysis using MetaboAnalyst
+[Jeff Xia]
 
 26.  Data analysis using workflow engines
 
 27.  Metabolic pathways and genome-scale metabolic models
 
 28.  Pathway analysis for targeted and untargeted metabolomics
+[Shuzhao Li]
 
 29.  Understanding metabolism via kinetic and flux models
 
@@ -101,4 +108,4 @@ Because these specific tools will keep evolving, it is as important to publish a
 34.  Analyzing metabolomics data for nutritional science
 
 35.  Analyzing metabolomics data for environmental health
-
+[Doug Walker]
