@@ -60,6 +60,8 @@ Because these specific tools will keep evolving, it is as important to publish a
 18.  Human Metabolome Database
 [David Wishart]
 
+1x. LIPID MAP
+
 19 GNPS and molecular networking
 
 20.  Computational annotation of metabolomics data
