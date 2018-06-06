@@ -23,10 +23,10 @@ Because these specific tools will keep evolving, it is as important to publish a
 3.    Overview of data pre-processing in GC-MS metabolomics
 
 4.    Metabolomics data processing using XCMS
-[Paul Benton, Xavi Domingo, Gary Siuzdak]
+**[Paul Benton, Xavi Domingo, Gary Siuzdak]**
 
 5.    Metabolomics data processing using MzMine and ADAP
-[Xiuxia Du]
+**[Xiuxia Du]**
 
 6.    Metabolomics data processing using OpenMS
 
@@ -53,12 +53,12 @@ Because these specific tools will keep evolving, it is as important to publish a
 15.  MassBank of North America
 
 16.  Metlin database
-[Carlos Guijas, Rafael Montenegro, Gary Siuzdak]
+**[Carlos Guijas, Rafael Montenegro, Gary Siuzdak]**
 
 17.  mzCould database
 
 18.  Human Metabolome Database
-[David Wishart]
+**[David Wishart]**
 
 1x. LIPID MAP
 
@@ -83,14 +83,14 @@ Because these specific tools will keep evolving, it is as important to publish a
 24.  Predictive modeling for metabolomics data
 
 25.  Web-based data analysis using MetaboAnalyst
-[Jeff Xia]
+**[Jeff Xia]**
 
 26.  Data analysis using workflow engines
 
 27.  Metabolic pathways and genome-scale metabolic models
 
 28.  Pathway analysis for targeted and untargeted metabolomics
-[Shuzhao Li]
+**[Shuzhao Li]**
 
 29.  Understanding metabolism via kinetic and flux models
 
@@ -109,4 +109,4 @@ Because these specific tools will keep evolving, it is as important to publish a
 34.  Analyzing metabolomics data for nutritional science
 
 35.  Analyzing metabolomics data for environmental health
-[Doug Walker]
+**[Doug Walker]**
