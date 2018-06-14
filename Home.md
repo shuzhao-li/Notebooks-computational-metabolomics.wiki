@@ -18,7 +18,8 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
 
-2.    Overview of data pre-processing in LC-MS metabolomics
+2.    Overview of data pre-processing and vendor software 
+**[Tim Garrett]**
 
 3.    Overview of data pre-processing in GC-MS metabolomics
 
@@ -48,21 +49,20 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 13.  Overview of spectral, metabolite and metabolic databases
 
-14.  NIST spectral library?? PubChem??
+14.  NIST spectral library?? PubChem?? LIPID MAP??
 
 15.  MassBank of North America
 
 16.  Metlin database
 **[Carlos Guijas, Rafael Montenegro, Gary Siuzdak]**
 
-17.  mzCould database
+17.  mzCould database??
 
 18.  Human Metabolome Database
 **[David Wishart]**
 
-1x. LIPID MAP
-
-19 GNPS and molecular networking
+19 Microbial products, GNPS and molecular networking
+**[Vanessa Phelan]**
 
 20.  Computational annotation of metabolomics data
 
