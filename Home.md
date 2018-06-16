@@ -30,6 +30,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 **[Xiuxia Du]**
 
 6.    Metabolomics data processing using OpenMS
+**[Oliver Kohlbacher]**
 
 7.    Data processing and deconvolution of tandem mass spectrometry
 
