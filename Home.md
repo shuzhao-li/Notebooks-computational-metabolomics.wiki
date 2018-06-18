@@ -17,6 +17,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 **Proposed Chapters [confirmed authors]:**
 
 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
+**[Steve Barnes]**
 
 2.    Overview of data pre-processing and vendor software 
 **[Tim Garrett]**
@@ -107,7 +108,9 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 33.  Model driven integration of metabolomics with other high-dimensional data
 
-34.  Analyzing metabolomics data for nutritional science
+34. Pharmacometabolomics, drug mechanisms
 
-35.  Analyzing metabolomics data for environmental health
+35.  Analyzing metabolomics data for nutritional science
+
+36.  Analyzing metabolomics data for environmental health
 **[Doug Walker]**
