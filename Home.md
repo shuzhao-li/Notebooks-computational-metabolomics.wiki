@@ -17,20 +17,25 @@ Because these specific tools will keep evolving, it is as important to publish a
 **Proposed Chapters [confirmed authors]:**
 
 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
+
 **[Steve Barnes]**
 
 2.    Overview of data pre-processing and vendor software 
+
 **[Tim Garrett]**
 
 3.    Overview of data pre-processing in GC-MS metabolomics
 
 4.    Metabolomics data processing using XCMS
+
 **[Paul Benton, Xavi Domingo, Gary Siuzdak]**
 
 5.    Metabolomics data processing using MzMine and ADAP
+
 **[Xiuxia Du]**
 
 6.    Metabolomics data processing using OpenMS
+
 **[Oliver Kohlbacher]**
 
 7.    Data processing and deconvolution of tandem mass spectrometry
@@ -38,6 +43,8 @@ Because these specific tools will keep evolving, it is as important to publish a
 8.    Isotope labeling experiments and data analysis
 
 9.    Data processing and analysis for nuclear magnetic resonance based metabolomics
+
+**[Wimal Pathmasiri]**
 
 10.  Approaches and data interpretation of lipidomics
 
@@ -56,14 +63,17 @@ Because these specific tools will keep evolving, it is as important to publish a
 15.  MassBank of North America
 
 16.  Metlin database
+
 **[Carlos Guijas, Rafael Montenegro, Gary Siuzdak]**
 
 17.  mzCould database??
 
 18.  Human Metabolome Database
+
 **[David Wishart]**
 
 19 Microbial products, GNPS and molecular networking
+
 **[Vanessa Phelan]**
 
 20.  Computational annotation of metabolomics data
@@ -85,6 +95,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 24.  Predictive modeling for metabolomics data
 
 25.  Web-based data analysis using MetaboAnalyst
+
 **[Jeff Xia]**
 
 26.  Data analysis using workflow engines
@@ -92,6 +103,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 27.  Metabolic pathways and genome-scale metabolic models
 
 28.  Pathway analysis for targeted and untargeted metabolomics
+
 **[Shuzhao Li]**
 
 29.  Understanding metabolism via kinetic and flux models
