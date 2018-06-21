@@ -14,115 +14,123 @@ The chapters are organized in four sections: common tools for data processing fo
 Because these specific tools will keep evolving, it is as important to publish a detailed protocol as to deliver a clear rationale. We will include in each chapter the reasoning of how methods are chosen and applied, and a few chapters to describe key concepts and principles in this field. Supplemental computer code will be made available as open source online (via GitHub), which can be continuously updated by the community.
  
  
-**Proposed Chapters [confirmed authors]:**
+**Proposed Chapters:**
 
-### 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
+[confirmed lead authors]
 
-**[Steve Barnes]**
+#### 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
 
-### 2.    Overview of data pre-processing and vendor software 
+[Steve Barnes]
 
-**[Tim Garrett]**
+#### 2.    Overview of data pre-processing and vendor software 
 
-### 3.    Overview of data pre-processing in GC-MS metabolomics
+[Tim Garrett]
 
-### 4.    Metabolomics data processing using XCMS
+#### 3.    Overview of data pre-processing in GC-MS metabolomics
 
-**[Paul Benton, Xavi Domingo, Gary Siuzdak]**
+#### 4.    Metabolomics data processing using XCMS
 
-5.    Metabolomics data processing using MzMine and ADAP
+[Paul Benton, Xavi Domingo, Gary Siuzdak]
 
-**[Xiuxia Du]**
+#### 5.    Metabolomics data processing using MzMine and ADAP
 
-6.    Metabolomics data processing using OpenMS
+[Xiuxia Du]
 
-**[Oliver Kohlbacher]**
+#### 6.    Metabolomics data processing using OpenMS
 
-7.    Data processing and deconvolution of tandem mass spectrometry
+[Oliver Kohlbacher]
 
-8.    Isotope labeling experiments and data analysis
+#### 7.    Data processing and deconvolution of tandem mass spectrometry
 
-9.    Data processing and analysis for nuclear magnetic resonance based metabolomics
+#### 8.    Isotope labeling experiments and data analysis
 
-**[Wimal Pathmasiri]**
+#### 9.    Data processing and analysis for nuclear magnetic resonance based metabolomics
 
-10.  Approaches and data interpretation of lipidomics
+[Wimal Pathmasiri]
 
-11.  Imaging metabolomics and data processing
+#### 10.  Approaches and data interpretation of lipidomics
 
-12.  Data management, standardization and quality control
+#### 11.  Imaging metabolomics and data processing
 
-
-***
-
-
-13.  Overview of spectral, metabolite and metabolic databases
-
-14.  NIST spectral library?? PubChem?? LIPID MAP??
-
-15.  MassBank of North America
-
-16.  Metlin database
-
-**[Carlos Guijas, Rafael Montenegro, Gary Siuzdak]**
-
-17.  mzCould database??
-
-18.  Human Metabolome Database
-
-**[David Wishart]**
-
-19 Microbial products, GNPS and molecular networking
-
-**[Vanessa Phelan]**
-
-20.  Computational annotation of metabolomics data
-
-21. In silico prediction of chemical reactions and fragments ??
+#### 12.  Data management, standardization and quality control
 
 
 ***
 
 
-20.  Overview of metabolomics data analysis and best practices
+#### 13.  Overview of spectral, metabolite and metabolic databases
 
-21.  Common tools for data science
+#### 14.  NIST spectral library?? PubChem?? LIPID MAP??
 
-22.  Multivariate data exploration and visualization
+#### 15.  MassBank of North America
 
-23.  Generalized linear models for metabolomics
+#### 16.  Metlin database
 
-24.  Predictive modeling for metabolomics data
+[Carlos Guijas, Rafael Montenegro, Gary Siuzdak]
 
-25.  Web-based data analysis using MetaboAnalyst
+#### 17.  mzCould database??
 
-**[Jeff Xia]**
+#### 18.  Human Metabolome Database
 
-26.  Data analysis using workflow engines
+[David Wishart]
 
-27.  Metabolic pathways and genome-scale metabolic models
+#### 19 Microbial products, GNPS and molecular networking
 
-28.  Pathway analysis for targeted and untargeted metabolomics
+[Vanessa Phelan]
 
-**[Shuzhao Li]**
+#### 20.  Computational annotation of metabolomics data
 
-29.  Understanding metabolism via kinetic and flux models
+#### 21. In silico prediction of chemical reactions and fragments ??
 
 
 ***
 
 
-30.  Application of metabolomics to precision medicine and disease epidemiology
+#### 20.  Overview of metabolomics data analysis and best practices
 
-31.  Assessing genetic influence on the metabolome
+#### 21.  Common tools for data science
 
-32.  Data driven networks and multi-omics integration
+#### 22.  Multivariate data exploration and visualization
 
-33.  Model driven integration of metabolomics with other high-dimensional data
+#### 23.  Generalized linear models for metabolomics
 
-34. Pharmacometabolomics, drug mechanisms
+#### 24.  Predictive modeling for metabolomics data
 
-35.  Analyzing metabolomics data for nutritional science
+#### 25.  Web-based data analysis using MetaboAnalyst
 
-36.  Analyzing metabolomics data for environmental health
-**[Doug Walker]**
+[Jeff Xia]
+
+#### 26.  Data analysis using workflow engines
+
+#### 27.  Metabolic pathways and genome-scale metabolic models
+
+#### 28.  Pathway analysis for targeted and untargeted metabolomics
+
+[Shuzhao Li]
+
+#### 29.  Understanding metabolism via kinetic and flux models
+
+
+***
+
+
+#### 30.  Application of metabolomics to precision medicine and disease epidemiology
+
+
+#### 31.  Assessing genetic influence on the metabolome
+
+
+#### 32.  Data driven networks and multi-omics integration
+
+
+#### 33.  Model driven integration of metabolomics with other high-dimensional data
+
+
+#### 34. Pharmacometabolomics, drug mechanisms
+
+
+#### 35.  Analyzing metabolomics data for nutritional science
+
+
+#### 36.  Analyzing metabolomics data for environmental health
+[Doug Walker]
