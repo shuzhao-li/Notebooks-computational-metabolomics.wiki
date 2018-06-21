@@ -16,17 +16,17 @@ Because these specific tools will keep evolving, it is as important to publish a
  
 **Proposed Chapters [confirmed authors]:**
 
-1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
+### 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
 
 **[Steve Barnes]**
 
-2.    Overview of data pre-processing and vendor software 
+### 2.    Overview of data pre-processing and vendor software 
 
 **[Tim Garrett]**
 
-3.    Overview of data pre-processing in GC-MS metabolomics
+### 3.    Overview of data pre-processing in GC-MS metabolomics
 
-4.    Metabolomics data processing using XCMS
+### 4.    Metabolomics data processing using XCMS
 
 **[Paul Benton, Xavi Domingo, Gary Siuzdak]**
 
