@@ -54,13 +54,14 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 12.  Data management, standardization and quality control
 
+[Saravanan Dayalan, Ute Roessner]
 
 ***
 
 
 #### 13.  Overview of spectral, metabolite and metabolic databases
 
-#### 14.  NIST spectral library?? PubChem?? LIPID MAP??
+#### 14.  NIST spectral library?? PubChem?? LIPID MAP?? mzCould database??
 
 #### 15.  MassBank of North America
 
@@ -68,9 +69,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 [Carlos Guijas, Rafael Montenegro, Gary Siuzdak]
 
-#### 17.  mzCould database??
-
-#### 18.  Human Metabolome Database
+#### 17.  Human Metabolome Database
 
 [David Wishart]
 
@@ -86,29 +85,37 @@ Because these specific tools will keep evolving, it is as important to publish a
 ***
 
 
-#### 20.  Overview of metabolomics data analysis and best practices
+#### 20.  Overview of metabolomics data analysis, primer to data science and best practices
 
-#### 21.  Common tools for data science
+
+#### 21.  Primer to population studies, generalized linear models for metabolomics
+
 
 #### 22.  Multivariate data exploration and visualization
 
-#### 23.  Generalized linear models for metabolomics
+
 
 #### 24.  Predictive modeling for metabolomics data
+
+
 
 #### 25.  Web-based data analysis using MetaboAnalyst
 
 [Jeff Xia]
 
+
 #### 26.  Data analysis using workflow engines
 
+
 #### 27.  Metabolic pathways and genome-scale metabolic models
+
 
 #### 28.  Pathway analysis for targeted and untargeted metabolomics
 
 [Shuzhao Li]
 
 #### 29.  Understanding metabolism via kinetic and flux models
+
 
 
 ***
@@ -124,6 +131,9 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 #### 33.  Model driven integration of metabolomics with other high-dimensional data
+
+
+#### 34. Plant metabolomics
 
 
 #### 34. Pharmacometabolomics, drug mechanisms
