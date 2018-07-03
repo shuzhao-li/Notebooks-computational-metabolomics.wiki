@@ -46,11 +46,14 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 9.    Data processing and analysis for nuclear magnetic resonance based metabolomics
 
-[Wimal Pathmasiri]
+[Wimal Pathmasiri, Susan Sumner]
 
 #### 10.  Approaches and data interpretation of lipidomics
 
-#### 11.  Imaging metabolomics and data processing
+[Jennifer Kyle]
+
+#### 11.  Imaging metabolomics and data processing [?? or out??]
+
 
 #### 12.  Data management, standardization and quality control
 
@@ -61,25 +64,30 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 13.  Overview of spectral, metabolite and metabolic databases
 
-#### 14.  NIST spectral library?? PubChem?? LIPID MAP?? mzCould database??
+To also cover  NIST spectral library?? PubChem?? LIPID MAP?? mzCould database?? MassBank of North America??
 
-#### 15.  MassBank of North America
-
-#### 16.  Metlin database
+#### 14.  Metlin database
 
 [Carlos Guijas, Rafael Montenegro, Gary Siuzdak]
 
-#### 17.  Human Metabolome Database
+#### 15.  Human Metabolome Database
 
 [David Wishart]
+
+
+#### 16.  Computational annotation of metabolomics data for uses
+
+
+#### 17.  Computational annotation of metabolomics data for developers
+
+including prediction of chemical reactions and fragments
+
 
 #### 19 Microbial products, GNPS and molecular networking
 
 [Vanessa Phelan]
 
-#### 20.  Computational annotation of metabolomics data
 
-#### 21. In silico prediction of chemical reactions and fragments ??
 
 
 ***
@@ -110,9 +118,20 @@ Because these specific tools will keep evolving, it is as important to publish a
 #### 27.  Metabolic pathways and genome-scale metabolic models
 
 
-#### 28.  Pathway analysis for targeted and untargeted metabolomics
+#### 28.  Pathway analysis for targeted and untargeted metabolomics, for users
 
-[Shuzhao Li]
+[Alla Karnovsky, Shuzhao Li, ??]
+
+
+
+#### 28.  Pathway analysis for targeted and untargeted metabolomics, for developers
+
+[Alla Karnovsky, Shuzhao Li, ??]
+
+
+
+
+
 
 #### 29.  Understanding metabolism via kinetic and flux models
 
@@ -128,6 +147,8 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 #### 32.  Data driven networks and multi-omics integration
+
+Separating application and perspective??
 
 
 #### 33.  Model driven integration of metabolomics with other high-dimensional data
