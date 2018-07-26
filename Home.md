@@ -16,77 +16,90 @@ Because these specific tools will keep evolving, it is as important to publish a
  
 **Proposed Chapters:**
 
-[confirmed lead authors]
+    [confirmed lead authors]
 
 #### 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
 
-[Steve Barnes]
+    [Steve Barnes] Background of technologies, high-level review of common practice and issues
 
 #### 2.    Overview of data pre-processing and vendor software 
 
-[Tim Garrett]
+    [Tim Garrett]
 
 #### 3.    Overview of data pre-processing in GC-MS metabolomics
+    [TBA]
 
 #### 4.    Metabolomics data processing using XCMS
 
-[Paul Benton, Xavi Domingo, Gary Siuzdak]
+    [Paul Benton, Xavi Domingo, Gary Siuzdak]
+
 
 #### 5.    Metabolomics data processing using MzMine and ADAP
 
-[Xiuxia Du]
+    [Xiuxia Du]
 
 #### 6.    Metabolomics data processing using OpenMS
 
-[Oliver Kohlbacher]
+    [Oliver Kohlbacher]
 
 #### 7.    Data processing and deconvolution of tandem mass spectrometry
 
+    [TBA]
+
 #### 8.    Isotope labeling experiments and data analysis
+
+    [TBA]
 
 #### 9.    Data processing and analysis for nuclear magnetic resonance based metabolomics
 
-[Wimal Pathmasiri, Susan Sumner]
+    [Wimal Pathmasiri, Susan Sumner]
 
 #### 10.  Approaches and data interpretation of lipidomics
 
-[Jennifer Kyle]
+    [Jennifer Kyle]
 
-#### 11.  Imaging metabolomics and data processing [?? or out??]
+#### 11.  Data management, standardization and quality control
+
+    [Saravanan Dayalan, Ute Roessner]
 
 
-#### 12.  Data management, standardization and quality control
+#### to be determined:
 
-[Saravanan Dayalan, Ute Roessner]
+Should we include imaging metabolomics?? 
+
+Ion mobility should wait for next version??
+
 
 ***
 
 
 #### 13.  Overview of spectral, metabolite and metabolic databases
 
-To also cover  NIST spectral library?? PubChem?? LIPID MAP?? mzCould database?? MassBank of North America??
+    [TBA] More a review type of article. 
+    Reporting standard in metabolite identification.
+    Also covering other common ones,  NIST spectral library, PubChem, LIPID MAP, MassBank of North America, etc. 
 
 #### 14.  Metlin database
 
-[Carlos Guijas, Rafael Montenegro, Gary Siuzdak]
+    [Carlos Guijas, Rafael Montenegro, Gary Siuzdak] 
 
 #### 15.  Human Metabolome Database
 
-[David Wishart]
+    [David Wishart]
 
 
-#### 16.  Computational annotation of metabolomics data for uses
-
+    [Computational annotation can be a group effort, then split into two chapters for different users]
+#### 16.  Computational annotation of metabolomics data for end users
+    [TBA]
 
 #### 17.  Computational annotation of metabolomics data for developers
-
+    [TBA]
 including prediction of chemical reactions and fragments
 
 
 #### 19 Microbial products, GNPS and molecular networking
 
-[Vanessa Phelan]
-
+    [Vanessa Phelan]
 
 
 
@@ -95,42 +108,44 @@ including prediction of chemical reactions and fragments
 
 #### 20.  Overview of metabolomics data analysis, primer to data science and best practices
 
-Data organization, reproducibility, version control, productivity
+    [TBA] Data organization, reproducibility, version control, productivity
 
 
 #### 21.  Primer to population studies, generalized linear models for metabolomics
 
-Introduction of basic epidemiology concepts
+    [TBA] to include an introduction of basic epidemiology concepts
 
 
 #### 22.  Multivariate data exploration and visualization
 
-
+    [TBA]
 
 #### 24.  Predictive modeling for metabolomics data
 
-
+    [TBA] mostly machine learning, classifiers
+ 
 
 #### 25.  Web-based data analysis using MetaboAnalyst
 
-[Jeff Xia]
+    [Jeff Xia]
 
 
 #### 26.  Data analysis using workflow engines
+    [TBA]
 
 
 #### 27.  Metabolic pathways and genome-scale metabolic models
 
 
-#### 28.  Pathway analysis for targeted and untargeted metabolomics, for users
 
-[Alla Karnovsky, Shuzhao Li, ??]
+    [Pathway/network can be a group effort, then split into 2 chapters for different users]
+#### 28.  Pathway analysis for targeted and untargeted metabolomics, for users
+    [Alla Karnovsky, Shuzhao Li, ??]
 
 
 
 #### 28.  Pathway analysis for targeted and untargeted metabolomics, for developers
-
-[Alla Karnovsky, Shuzhao Li, ??]
+    [Alla Karnovsky, Shuzhao Li, ??]
 
 
 
@@ -138,11 +153,11 @@ Introduction of basic epidemiology concepts
 
 
 #### 29.  Understanding metabolism via kinetic and flux models
-
+    [TBA]
 
 
 ***
-
+    [This section is more domain specific. Each chapter will need overview and perspectives.]
 
 #### 30.  Application of metabolomics to precision medicine and disease epidemiology
 
@@ -152,7 +167,6 @@ Introduction of basic epidemiology concepts
 
 #### 32.  Data driven networks and multi-omics integration
 
-Separating application and perspective??
 
 
 #### 33.  Model driven integration of metabolomics with other high-dimensional data
@@ -168,4 +182,4 @@ Separating application and perspective??
 
 
 #### 36.  Analyzing metabolomics data for environmental health
-[Doug Walker]
+    [Doug Walker]
