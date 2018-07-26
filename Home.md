@@ -95,8 +95,12 @@ including prediction of chemical reactions and fragments
 
 #### 20.  Overview of metabolomics data analysis, primer to data science and best practices
 
+Data organization, reproducibility, version control, productivity
+
 
 #### 21.  Primer to population studies, generalized linear models for metabolomics
+
+Introduction of basic epidemiology concepts
 
 
 #### 22.  Multivariate data exploration and visualization
