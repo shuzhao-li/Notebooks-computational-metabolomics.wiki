@@ -176,7 +176,8 @@ including prediction of chemical reactions and fragments
 
 
 #### 34. Pharmacometabolomics, drug mechanisms
-
+    [Anubhav Srivastava, Thomas Kralj and Darren Creek]
+"Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
 
 #### 35.  Analyzing metabolomics data for nutritional science
 
