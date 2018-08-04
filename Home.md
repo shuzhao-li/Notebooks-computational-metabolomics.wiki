@@ -48,7 +48,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 8.    Isotope labeling experiments and data analysis
 
-    [TBA]
+    [Potential authors in discussion; possible split to one overview and one practical chapter]
 
 #### 9.    Data processing and analysis for nuclear magnetic resonance based metabolomics
 
@@ -62,12 +62,6 @@ Because these specific tools will keep evolving, it is as important to publish a
 
     [Saravanan Dayalan, Ute Roessner]
 
-
-#### to be determined:
-
-Should we include imaging metabolomics?? 
-
-Ion mobility should wait for next version??
 
 
 ***
@@ -153,7 +147,7 @@ including prediction of chemical reactions and fragments
 
 
 #### 29.  Understanding metabolism via kinetic and flux models
-    [TBA]
+    [Potential authors in discussion]
 
 
 ***
@@ -168,8 +162,8 @@ including prediction of chemical reactions and fragments
 #### 32.  Data driven networks and multi-omics integration
 
 
-
 #### 33.  Model driven integration of metabolomics with other high-dimensional data
+ [Potential authors in discussion]
 
 
 #### 34. Plant metabolomics
@@ -184,3 +178,9 @@ including prediction of chemical reactions and fragments
 
 #### 36.  Analyzing metabolomics data for environmental health
     [Doug Walker]
+
+
+***
+Other discussions:
+
+Should imaging metabolomics, ion mobility wait for future edition?
