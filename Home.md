@@ -161,12 +161,12 @@ including prediction of chemical reactions and fragments
 
 
 #### 31.  Model driven integration of metabolomics with other high-dimensional data
- [Potential authors in discussion]
+    [Potential authors in discussion]
 
 
 #### 32. Plant metabolomics  
 
-[Alisdair Fernie]
+    [Alisdair Fernie]
 
 Maybe covering nutrition too?
 
