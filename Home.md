@@ -164,9 +164,11 @@ including prediction of chemical reactions and fragments
  [Potential authors in discussion]
 
 
-#### 32. Plant metabolomics, 
+#### 32. Plant metabolomics  
 
-Maybe covering nutritional science
+[Alisdair Fernie]
+
+Maybe covering nutrition too?
 
 
 #### 33. Pharmacometabolomics, drug mechanisms
