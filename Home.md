@@ -46,19 +46,24 @@ Because these specific tools will keep evolving, it is as important to publish a
 
     [TBA]
 
-#### 8.    Isotope labeling experiments and data analysis
+#### 8.     Conceptual considerations of stable isotope resolved metabolomics
 
-    [Potential authors in discussion; possible split to one overview and one practical chapter]
+    [Potential authors in discussion]
 
-#### 9.    Data processing and analysis for nuclear magnetic resonance based metabolomics
+#### 9.     Practical example of stable isotope resolved metabolomics and data analysis
+
+    [Potential authors in discussion]
+
+
+#### 10.    Data processing and analysis for nuclear magnetic resonance based metabolomics
 
     [Wimal Pathmasiri, Susan Sumner]
 
-#### 10.  Approaches and data interpretation of lipidomics
+#### 11.  Approaches and data interpretation of lipidomics
 
     [Jennifer Kyle]
 
-#### 11.  Data management, standardization and quality control
+#### 12.  Data management, standardization and quality control
 
     [Saravanan Dayalan, Ute Roessner]
 
@@ -91,7 +96,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 including prediction of chemical reactions and fragments
 
 
-#### 19 Microbial products, GNPS and molecular networking
+#### 18 Microbial products, GNPS and molecular networking
 
     [Vanessa Phelan]
 
@@ -100,87 +105,80 @@ including prediction of chemical reactions and fragments
 ***
 
 
-#### 20.  Overview of metabolomics data analysis, primer to data science and best practices
+#### 19.  Overview of metabolomics data analysis, primer to data science and best practices
 
     [TBA] Data organization, reproducibility, version control, productivity
+          Brief coverage of workflow engines, virtualization, etc.
 
-
-#### 21.  Primer to population studies, generalized linear models for metabolomics
+#### 20.  Primer to population studies, generalized linear models for metabolomics
 
     [TBA] to include an introduction of basic epidemiology concepts
 
 
-#### 22.  Multivariate data exploration and visualization
+#### 21.  Multivariate data exploration and visualization
 
     [TBA]
 
-#### 24.  Predictive modeling for metabolomics data
+#### 22.  Predictive modeling for metabolomics data
 
     [TBA] mostly machine learning, classifiers
  
 
-#### 25.  Web-based data analysis using MetaboAnalyst
+#### 23.  Web-based data analysis using MetaboAnalyst
 
     [Jeff Xia]
 
 
-#### 26.  Data analysis using workflow engines
-    [TBA]
-
-
-#### 27.  Metabolic pathways and genome-scale metabolic models
-
+#### 24.  Metabolic pathways and genome-scale metabolic models
+    [Potential authors in discussion]
 
 
     [Pathway/network can be a group effort, then split into 2 chapters for different users]
-#### 28.  Pathway analysis for targeted and untargeted metabolomics, for users
+#### 25.  Pathway analysis for targeted and untargeted metabolomics, for users
     [Alla Karnovsky, Shuzhao Li, ??]
 
 
 
-#### 28.  Pathway analysis for targeted and untargeted metabolomics, for developers
+#### 26.  Pathway analysis for targeted and untargeted metabolomics, for developers
     [Alla Karnovsky, Shuzhao Li, ??]
 
 
 
-
-
-
-#### 29.  Understanding metabolism via kinetic and flux models
+#### 27.  Understanding metabolism via kinetic and flux models
     [Potential authors in discussion]
 
 
 ***
-    [This section is more domain specific. Each chapter will need overview and perspectives.]
+    [This section is more domain specific. Each chapter will need overview and perspectives. Some overview of precision medicine and disease epidemiology should be provided.]
 
-#### 30.  Application of metabolomics to precision medicine and disease epidemiology
+#### 28.  Application of metabolomics to cardiometabolic and renal disease
+    [Eugene Rhee]
 
-
-#### 31.  Assessing genetic influence on the metabolome
-
-
-#### 32.  Data driven networks and multi-omics integration
+#### 29.  Assessing genetic influence on the metabolome
 
 
-#### 33.  Model driven integration of metabolomics with other high-dimensional data
+#### 30.  Data driven networks and multi-omics integration
+
+
+#### 31.  Model driven integration of metabolomics with other high-dimensional data
  [Potential authors in discussion]
 
 
-#### 34. Plant metabolomics
+#### 32. Plant metabolomics, 
+
+Maybe covering nutritional science
 
 
-#### 34. Pharmacometabolomics, drug mechanisms
+#### 33. Pharmacometabolomics, drug mechanisms
     [Anubhav Srivastava, Thomas Kralj and Darren Creek]
 "Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
 
-#### 35.  Analyzing metabolomics data for nutritional science
 
-
-#### 36.  Analyzing metabolomics data for environmental health
-    [Doug Walker]
+#### 34.  Analyzing metabolomics data for environmental health
+    [Tianwei Yu, Doug Walker, in discussion]
 
 
 ***
 Other discussions:
 
-Should imaging metabolomics, ion mobility wait for future edition?
+Should imaging metabolomics, ion mobility wait for a future edition?
