@@ -48,11 +48,11 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 8.     Conceptual considerations of stable isotope resolved metabolomics
 
-    [Potential authors in discussion]
+    [Stephen Previs, Richard Higashi]
 
 #### 9.     Practical example of stable isotope resolved metabolomics and data analysis
 
-    [Potential authors in discussion]
+    [Richard Higashi, Stephen Previs]
 
 
 #### 10.    Data processing and analysis for nuclear magnetic resonance based metabolomics
@@ -89,10 +89,10 @@ Because these specific tools will keep evolving, it is as important to publish a
 
     [Computational annotation can be a group effort, then split into two chapters for different users]
 #### 16.  Computational annotation of metabolomics data for end users
-    [TBA]
+    [Potential authors in discussion]
 
 #### 17.  Computational annotation of metabolomics data for developers
-    [TBA]
+    [Potential authors in discussion]
 including prediction of chemical reactions and fragments
 
 
@@ -158,6 +158,7 @@ including prediction of chemical reactions and fragments
 
 
 #### 30.  Data driven networks and multi-omics integration
+    [Potential authors in discussion]
 
 
 #### 31.  Model driven integration of metabolomics with other high-dimensional data
