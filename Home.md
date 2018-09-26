@@ -130,10 +130,9 @@ including prediction of chemical reactions and fragments
 
 
 #### 24.  Metabolic pathways and genome-scale metabolic models
-    [Potential authors in discussion]
+    [Michael Witting]
 
 
-    [Pathway/network can be a group effort, then split into 2 chapters for different users]
 #### 25.  Pathway analysis for targeted and untargeted metabolomics, for users
     [Alla Karnovsky, Shuzhao Li, ??]
 
