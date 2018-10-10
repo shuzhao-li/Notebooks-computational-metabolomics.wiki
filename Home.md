@@ -74,9 +74,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 13.  Overview of spectral, metabolite and metabolic databases
 
-    [TBA] More a review type of article. 
-    Reporting standard in metabolite identification.
-    Also covering other common ones,  NIST spectral library, PubChem, LIPID MAP, MassBank of North America, etc. 
+    [Zheng-Jiang Zhu] 
 
 #### 14.  Metlin database
 
@@ -168,7 +166,6 @@ including prediction of chemical reactions and fragments
 
     [Alisdair Fernie]
 
-Maybe covering nutrition too?
 
 
 #### 33. Pharmacometabolomics, drug mechanisms
@@ -176,11 +173,8 @@ Maybe covering nutrition too?
 "Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
 
 
-#### 34.  Analyzing metabolomics data for environmental health
-    [Tianwei Yu, Doug Walker, in discussion]
+#### 34.  Analyzing metabolomics data for environmental health and exposome
+    [Caroline Johnson]
 
 
-***
-Other discussions:
 
-Should imaging metabolomics, ion mobility wait for a future edition?
