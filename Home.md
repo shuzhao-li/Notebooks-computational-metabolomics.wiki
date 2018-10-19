@@ -20,7 +20,8 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
 
-    [Steve Barnes] Background of technologies, high-level review of common practice and issues
+    [Steve Barnes] 
+    Background of technologies, high-level review of common practice and issues
 
 #### 2.    Overview of data pre-processing and vendor software 
 
@@ -84,16 +85,10 @@ Because these specific tools will keep evolving, it is as important to publish a
 
     [David Wishart]
 
-#### 16.  Computational annotation of metabolomics data 
+#### 16.  Metabolite annotation, considerations for users and developers
     [Karan Uppal]
-including prediction of chemical reactions and fragments?
 
-
-#### 17.  TBA
-
-
-
-#### 18 Microbial products, GNPS and molecular networking
+#### 17 Microbial products, GNPS and molecular networking
 
     [Vanessa Phelan]
 
@@ -105,11 +100,8 @@ including prediction of chemical reactions and fragments?
     [TBA] 
           Data organization, reproducibility, version control, productivity
           Brief coverage of workflow engines, virtualization, etc.
-          Primer to  basic epidemiology concepts, generalized linear models for metabolomics
-
 
 #### 20.  Multivariate data exploration and visualization
-
     [TBA]
 
 
@@ -119,7 +111,6 @@ including prediction of chemical reactions and fragments?
  
 
 #### 22.  Web-based data analysis using MetaboAnalyst
-
     [Jeff Xia]
 
 
@@ -139,10 +130,13 @@ including prediction of chemical reactions and fragments?
     [This section is more domain specific. Each chapter will need overview and perspectives. Some overview of precision medicine and disease epidemiology should be provided.]
 
 
-#### 26.  Overview of population studies, Reproducible data analysis, research ethics 
-
-     genetic influence on the metabolome
+#### 26.  Overview of population studies, state of art, challenges and opportunities
+    [group effort]
      relation to genome and exposome, 
+     Primer to  basic epidemiology concepts, Reproducible data analysis, research ethics
+     Improving knowledge landscape, prediction of chemical reactions and fragments
+     ...
+
 
 #### 27. Plant metabolomics  
 
@@ -155,12 +149,11 @@ including prediction of chemical reactions and fragments?
 
 #### 29. Pharmacometabolomics, drug mechanisms
     [Anubhav Srivastava, Thomas Kralj and Darren Creek]
-"Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
+    "Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
 
 
 #### 30.  Analyzing metabolomics data for environmental health and exposome
     [Caroline Johnson]
-
 
 
 #### 30.  Data driven networks and multi-omics integration
