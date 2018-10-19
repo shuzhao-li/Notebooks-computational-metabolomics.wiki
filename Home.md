@@ -84,14 +84,13 @@ Because these specific tools will keep evolving, it is as important to publish a
 
     [David Wishart]
 
+#### 16.  Computational annotation of metabolomics data 
+    [Karan Uppal]
+including prediction of chemical reactions and fragments?
 
-    [Computational annotation can be a group effort, then split into two chapters for different users]
-#### 16.  Computational annotation of metabolomics data for end users
-    [Potential authors in discussion]
 
-#### 17.  Computational annotation of metabolomics data for developers
-    [Potential authors in discussion]
-including prediction of chemical reactions and fragments
+#### 17.  TBA
+
 
 
 #### 18 Microbial products, GNPS and molecular networking
@@ -101,57 +100,67 @@ including prediction of chemical reactions and fragments
 
 
 ***
-
-
 #### 19.  Overview of metabolomics data analysis, primer to data science and best practices
 
-    [TBA] Data organization, reproducibility, version control, productivity
+    [TBA] 
+          Data organization, reproducibility, version control, productivity
           Brief coverage of workflow engines, virtualization, etc.
-
-#### 20.  Primer to population studies, generalized linear models for metabolomics
-
-    [TBA] to include an introduction of basic epidemiology concepts
+          Primer to  basic epidemiology concepts, generalized linear models for metabolomics
 
 
-#### 21.  Multivariate data exploration and visualization
+#### 20.  Multivariate data exploration and visualization
 
     [TBA]
 
-#### 22.  Predictive modeling for metabolomics data
 
-    [TBA] mostly machine learning, classifiers
+#### 21.  Predictive modeling for metabolomics data
+
+    [Katerina Kechris, Debashis Ghosh] 
  
 
-#### 23.  Web-based data analysis using MetaboAnalyst
+#### 22.  Web-based data analysis using MetaboAnalyst
 
     [Jeff Xia]
 
 
-#### 24.  Metabolic pathways and genome-scale metabolic models
+#### 23.  Metabolic pathways and genome-scale metabolic models
     [Michael Witting]
 
 
-#### 25.  Pathway analysis for targeted and untargeted metabolomics, for users
+#### 24.  Pathway analysis for targeted and untargeted metabolomics, for users and for developers
     [Alla Karnovsky, Shuzhao Li, ??]
 
 
-
-#### 26.  Pathway analysis for targeted and untargeted metabolomics, for developers
-    [Alla Karnovsky, Shuzhao Li, ??]
-
-
-
-#### 27.  Understanding metabolism via kinetic and flux models
+#### 25.  Understanding metabolism via kinetic and flux models
     [Potential authors in discussion]
 
 
 ***
     [This section is more domain specific. Each chapter will need overview and perspectives. Some overview of precision medicine and disease epidemiology should be provided.]
 
+
+#### 26.  Overview of population studies, Reproducible data analysis, research ethics 
+
+     genetic influence on the metabolome
+     relation to genome and exposome, 
+
+#### 27. Plant metabolomics  
+
+    [Alisdair Fernie]
+
+
 #### 28.  Application of metabolomics to cardiometabolic and renal disease
     [Eugene Rhee]
 
-#### 29.  Assessing genetic influence on the metabolome
+
+#### 29. Pharmacometabolomics, drug mechanisms
+    [Anubhav Srivastava, Thomas Kralj and Darren Creek]
+"Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
+
+
+#### 30.  Analyzing metabolomics data for environmental health and exposome
+    [Caroline Johnson]
+
 
 
 #### 30.  Data driven networks and multi-omics integration
@@ -160,21 +169,4 @@ including prediction of chemical reactions and fragments
 
 #### 31.  Model driven integration of metabolomics with other high-dimensional data
     [Potential authors in discussion]
-
-
-#### 32. Plant metabolomics  
-
-    [Alisdair Fernie]
-
-
-
-#### 33. Pharmacometabolomics, drug mechanisms
-    [Anubhav Srivastava, Thomas Kralj and Darren Creek]
-"Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
-
-
-#### 34.  Analyzing metabolomics data for environmental health and exposome
-    [Caroline Johnson]
-
-
 
