@@ -66,7 +66,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 12.  Data management, standardization and quality control
 
-    [Saravanan Dayalan, Ute Roessner]
+    [Change of plan, need new authors]
 
 
 
@@ -111,7 +111,7 @@ Because these specific tools will keep evolving, it is as important to publish a
  
 
 #### 22.  Web-based data analysis using MetaboAnalyst
-    [Jeff Xia]
+    [Jasmine Chong and Jianguo Xia]
 
 
 #### 23.  Metabolic pathways and genome-scale metabolic models
@@ -119,7 +119,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 #### 24.  Pathway analysis for targeted and untargeted metabolomics, for users and for developers
-    [Alla Karnovsky, Shuzhao Li, ??]
+    [Alla Karnovsky, Shuzhao Li]
 
 
 #### 25.  Understanding metabolism via kinetic and flux models
@@ -138,9 +138,10 @@ Because these specific tools will keep evolving, it is as important to publish a
      ...
 
 
-#### 27. Plant metabolomics  
+#### 27. Putative identification of plant metabolites from high-throughput and high-resolution mass spectrometry metabolomics 
 
-    [Alisdair Fernie]
+    [Thomas Naake, Emmanuel Gaquere, Alisdair Fernie]
+    Please also cover specific issues and challenges in plant metabolomics.
 
 
 #### 28.  Application of metabolomics to cardiometabolic and renal disease
@@ -153,7 +154,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 #### 30.  Analyzing metabolomics data for environmental health and exposome
-    [Caroline Johnson]
+    [Yuping Cai and Caroline H. Johnson]
 
 
 #### 30.  Data driven networks and multi-omics integration
