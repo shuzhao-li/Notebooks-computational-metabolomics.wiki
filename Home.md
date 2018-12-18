@@ -114,7 +114,7 @@ Because these specific tools will keep evolving, it is as important to publish a
     [Jasmine Chong and Jianguo Xia]
 
 
-#### 23.  Metabolic pathways and genome-scale metabolic models
+#### 23.  Genome-scale metabolic models and metabolomics
     [Michael Witting]
 
 
@@ -157,10 +157,7 @@ Because these specific tools will keep evolving, it is as important to publish a
     [Yuping Cai and Caroline H. Johnson]
 
 
-#### 30.  Data driven networks and multi-omics integration
+#### 30.  Integration of metabolomics with other high-dimensional data
     [Potential authors in discussion]
 
-
-#### 31.  Model driven integration of metabolomics with other high-dimensional data
-    [Potential authors in discussion]
 
