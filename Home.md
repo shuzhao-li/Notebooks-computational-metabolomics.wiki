@@ -28,7 +28,7 @@ Because these specific tools will keep evolving, it is as important to publish a
     [Tim Garrett]
 
 #### 3.    Overview of data pre-processing in GC-MS metabolomics
-    [TBA]
+    [To move into 4-6]
 
 #### 4.    Metabolomics data processing using XCMS
 
@@ -43,9 +43,9 @@ Because these specific tools will keep evolving, it is as important to publish a
 
     [Oliver Kohlbacher]
 
-#### 7.    Data processing and deconvolution of tandem mass spectrometry
+#### 7.    Tandem mass spectrometry and fragment prediction
 
-    [TBA]
+    [Marcus Ludwig and Sebastian Boecker]
 
 #### 8.     Conceptual considerations of stable isotope resolved metabolomics
 
@@ -95,9 +95,9 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 ***
-#### 19.  Overview of metabolomics data analysis, primer to data science and best practices
+#### 19.  A bioinformatics primer to data science 
 
-    [TBA] 
+    [Shuzhao Li, and ??] 
           Data organization, reproducibility, version control, productivity
           Brief coverage of workflow engines, virtualization, etc.
 
