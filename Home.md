@@ -92,7 +92,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 ***
 #### 16.  A bioinformatics primer to data science 
 
-    [Shuzhao Li, and ??] 
+    [Shuzhao Li, Steven Pittard] 
           Data organization, reproducibility, version control, productivity
           Brief coverage of workflow engines, virtualization, etc.  
           Multivariate data exploration and visualization
@@ -117,18 +117,19 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 #### 21.  Understanding metabolism via kinetic and flux models
-    [Potential authors in discussion]
+    [??]
 
 
 ***
     [This section is more domain specific. Each chapter will need overview and perspectives. Some overview of precision medicine and disease epidemiology should be provided.]
 
 
-#### 22.  Overview of population studies, state of art, challenges and opportunities
+#### 22.  Challenges and opportunities of metabolomics in health related research
     [group effort]
      relation to genome and exposome, 
-     Primer to  basic epidemiology concepts, Reproducible data analysis, research ethics
-     Improving knowledge landscape, prediction of chemical reactions and fragments
+     Reproducible data analysis, research ethics
+     proper reporting of metabolomics analysis
+     Disease models
      ...
 
 
@@ -139,7 +140,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 #### 24.  Application of metabolomics to cardiometabolic and renal disease
-    [Eugene Rhee]
+    [Casey Rebholz, Eugene Rhee]
 
 
 #### 25. Pharmacometabolomics, drug mechanisms
@@ -151,7 +152,7 @@ Because these specific tools will keep evolving, it is as important to publish a
     [Yuping Cai and Caroline H. Johnson]
 
 
-#### 27.  Integration of metabolomics with other high-dimensional data
-    [Potential authors in discussion]
+#### 27.  Integration of metabolomics in Systems biology
+    [Guangyan Zhou, Shuzhao Li, Jianguo Xia]
 
 
