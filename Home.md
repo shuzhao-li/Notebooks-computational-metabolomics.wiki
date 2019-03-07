@@ -149,7 +149,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 
 #### 26.  Analyzing metabolomics data for environmental health and exposome
-    [Yuping Cai and Caroline H. Johnson]
+    [Yuping Cai, Ana Rosen Vollmar and Caroline H. Johnson]
 
 
 #### 27.  Integration of metabolomics in Systems biology
