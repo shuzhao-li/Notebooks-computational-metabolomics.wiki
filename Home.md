@@ -7,116 +7,114 @@
 
 **Title: Computational Methods and Data Analysis for Metabolomics**
 
-**Author deadline**: March 1, 2019
+**Completion**: May 1, 2019
  
 The field of metabolomics is undergoing an explosive growth, due to the enormous potential of metabolomics in understanding biology and disease and in improving human health. This also creates a large gap in training on metabolomics data analysis. This book will provide a comprehensive guide to scientists, engineers and students that employ metabolomics in their work, with an emphasis on the understanding and interpretation of the data.
 The chapters are organized in four sections: common tools for data processing for major platforms, using database resources, major techniques in data analysis, and integration with other data types and specific scientific domains.
 Because these specific tools will keep evolving, it is as important to publish a detailed protocol as to deliver a clear rationale. We will include in each chapter the reasoning of how methods are chosen and applied, and a few chapters to describe key concepts and principles in this field. Supplemental computer code will be made available as open source online (via GitHub), which can be continuously updated by the community.
  
  
-**Proposed Chapters:**
+**List of Chapters:**
 
-    [confirmed lead authors]
 
 #### 1.    Overview of experimental methods and study design in metabolomics, and statistical considerations
 
     [Steve Barnes] 
     Background of technologies, high-level review of common practice and issues
 
-#### 2.    Overview of data pre-processing and vendor software 
-
-    [Tim Garrett]
-
-
-#### 3.    Metabolomics data processing using XCMS
+#### 2.    Metabolomics data processing using XCMS
 
     [Paul Benton, Xavi Domingo, Gary Siuzdak]
+    Received.
 
-
-#### 4.    Metabolomics data processing using MzMine and ADAP
+#### 3.    Metabolomics data processing using MzMine and ADAP
 
     [Xiuxia Du]
+    Ongoing. Draft seen.
 
-#### 5.    Metabolomics data processing using OpenMS
+#### 4.    Metabolomics data processing using OpenMS
 
     [Oliver Kohlbacher, Marc Rurik]
+    Received.
 
-#### 6.    Tandem mass spectrometry and fragment prediction
+#### 5.    Tandem mass spectrometry and fragment prediction
 
     [Marcus Ludwig and Sebastian Boecker]
+    Received.
 
+#### 6.     Stable isotope resolved metabolomics
 
-#### 7.     Conceptual considerations of stable isotope resolved metabolomics
+    [Stephen Previs]
+    Internal clearance.
 
-    [Stephen Previs, Richard Higashi]
-
-#### 8.     Practical example of stable isotope resolved metabolomics and data analysis
-
-    [Richard Higashi, Stephen Previs]
-
-
-#### 9.    Data processing and analysis for nuclear magnetic resonance based metabolomics
+#### 7.    Data processing and analysis for nuclear magnetic resonance based metabolomics
 
     [Wimal Pathmasiri, Susan Sumner]
+    Internal review.
 
-#### 10.  Approaches and data interpretation of lipidomics
+
+#### 8.  Approaches and data interpretation of lipidomics
 
     [Jennifer Kyle]
-
+    Internal clearance
 
 
 ***
 
 
-#### 11.  Overview of spectral, metabolite and metabolic databases
+#### 9.  Overview of spectral, metabolite and metabolic databases
 
     [Zheng-Jiang Zhu] 
+    In progress
 
-#### 12.  Metlin database
+#### 10.  Metlin database
 
     [Carlos Guijas, Rafael Montenegro, Gary Siuzdak] 
+    Received.
 
-#### 13.  Human Metabolome Database
+#### 11.  Human Metabolome Database
 
     [David Wishart]
+    Received.
 
-#### 14.  Metabolite annotation, considerations for users and developers
+#### 12.  Metabolite annotation, considerations for users and developers
     [Karan Uppal]
+    In progress. Draft seen.
 
-#### 15. Microbial products, GNPS and molecular networking
+#### 13. Microbial products, GNPS and molecular networking
 
     [Vanessa Phelan]
-
+    Received.
 
 
 ***
-#### 16.  A bioinformatics primer to data science 
+#### 14.  A bioinformatics primer to data science 
 
     [Shuzhao Li, Steven Pittard] 
           Data organization, reproducibility, version control, productivity
           Brief coverage of workflow engines, virtualization, etc.  
           Multivariate data exploration and visualization
-    
+    In progress.
 
 
-#### 17.  Predictive modeling for metabolomics data
+#### 15.  Predictive modeling for metabolomics data
 
     [Katerina Kechris, Debashis Ghosh] 
- 
+    In progress.
 
-#### 18.  Web-based data analysis using MetaboAnalyst
+#### 16.  Web-based data analysis using MetaboAnalyst
     [Jasmine Chong and Jianguo Xia]
+    In progress. Draft done.
 
-
-#### 19.  Genome-scale metabolic models and metabolomics
+#### 17.  Genome-scale metabolic models and metabolomics
     [Michael Witting]
+    In progress.
 
-
-#### 20.  Pathway analysis for targeted and untargeted metabolomics, for users and for developers
+#### 18.  Pathway analysis for targeted and untargeted metabolomics, for users and for developers
     [Alla Karnovsky, Shuzhao Li]
+    In progress. 
 
-
-#### 21.  Understanding metabolism via kinetic and flux models
+#### 19.  Understanding metabolism via kinetic and flux models
     [??]
 
 
@@ -124,7 +122,7 @@ Because these specific tools will keep evolving, it is as important to publish a
     [This section is more domain specific. Each chapter will need overview and perspectives. Some overview of precision medicine and disease epidemiology should be provided.]
 
 
-#### 22.  Challenges and opportunities of metabolomics in health related research
+#### 20.  Challenges and opportunities of metabolomics in health related research
     [group effort]
      relation to genome and exposome, 
      Reproducible data analysis, research ethics
@@ -133,26 +131,26 @@ Because these specific tools will keep evolving, it is as important to publish a
      ...
 
 
-#### 23. Putative identification of plant metabolites from high-throughput and high-resolution mass spectrometry metabolomics 
+#### 21. Putative identification of plant metabolites from high-throughput and high-resolution mass spectrometry metabolomics 
 
     [Thomas Naake, Emmanuel Gaquere, Alisdair Fernie]
-    Please also cover specific issues and challenges in plant metabolomics.
+    Received and revised.
 
 
-#### 24.  Application of metabolomics to cardiometabolic and renal disease
+#### 22.  Application of metabolomics to cardiometabolic and renal disease
     [Casey Rebholz, Eugene Rhee]
+    Received.
 
-
-#### 25. Pharmacometabolomics, drug mechanisms
+#### 23. Pharmacometabolomics, drug mechanisms
     [Anubhav Srivastava, Thomas Kralj and Darren Creek]
     "Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
+    In progress. 
 
-
-#### 26.  Analyzing metabolomics data for environmental health and exposome
+#### 24.  Analyzing metabolomics data for environmental health and exposome
     [Yuping Cai, Ana Rosen Vollmar and Caroline H. Johnson]
+    Received.
 
-
-#### 27.  Integration of metabolomics in Systems biology
+#### 25.  Integration of metabolomics in Systems biology
     [Guangyan Zhou, Shuzhao Li, Jianguo Xia]
-
+    In progress. Draft seen.
 
