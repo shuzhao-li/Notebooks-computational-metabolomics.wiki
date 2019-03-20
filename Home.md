@@ -24,7 +24,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 2.    Metabolomics data processing using XCMS
 
-    [Paul Benton, Xavi Domingo, Gary Siuzdak]
+    [Xavi Domingo, Gary Siuzdak] The Scripps Research Institute
     Received.
 
 #### 3.    Metabolomics data processing using MzMine and ADAP
@@ -34,17 +34,17 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 4.    Metabolomics data processing using OpenMS
 
-    [Oliver Kohlbacher, Marc Rurik]
+    [Marc Rurik, Oliver Alka, Fabian Aicheler, and Oliver Kohlbacher] University of Tubingen
     Received.
 
-#### 5.    Tandem mass spectrometry and fragment prediction
+#### 5.    De novo molecular formula annotation and structure elucidation using SIRIUS 4
 
-    [Marcus Ludwig and Sebastian Boecker]
+    [Marcus Ludwig, Markus Fleischauer, Kai Du ̈hrkop, Martin A. Hoffmann and Sebastian B ̈ocker] Friedrich-Schiller-University, Jena
     Received.
 
 #### 6.     Stable isotope resolved metabolomics
 
-    [Stephen Previs]
+    [Stephen Previs] Merck
     Internal clearance.
 
 #### 7.    Data processing and analysis for nuclear magnetic resonance based metabolomics
@@ -55,7 +55,7 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 8.  Approaches and data interpretation of lipidomics
 
-    [Jennifer Kyle]
+    [Jennifer Kyle] PNNL
     Internal clearance
 
 
@@ -69,26 +69,34 @@ Because these specific tools will keep evolving, it is as important to publish a
 
 #### 10.  Metlin database
 
-    [Carlos Guijas, Rafael Montenegro, Gary Siuzdak] 
+    [J. Rafael Montenegro-Burke, Carlos Guijas, Gary Siuzdak] The Scripps Research Institute
     Received.
 
 #### 11.  Human Metabolome Database
 
-    [David Wishart]
+    [David Wishart] 
     Received.
 
 #### 12.  Metabolite annotation, considerations for users and developers
     [Karan Uppal]
     In progress. Draft seen.
 
-#### 13. Microbial products, GNPS and molecular networking
 
-    [Vanessa Phelan]
+
+#### 13. Putative identification of plant metabolites from high-throughput and high-resolution mass spectrometry metabolomics 
+
+    [Thomas Naake, Emmanuel Gaquere, Alisdair Fernie]
+    Received and revised.
+
+
+#### 14. Feature Based Molecular Networking for Metabolite Annotation
+
+    [Vanessa Phelan] University of Colorado
     Received.
 
 
 ***
-#### 14.  A bioinformatics primer to data science 
+#### 15.  A bioinformatics primer to data science 
 
     [Shuzhao Li, Steven Pittard] 
           Data organization, reproducibility, version control, productivity
@@ -97,24 +105,24 @@ Because these specific tools will keep evolving, it is as important to publish a
     In progress.
 
 
-#### 15.  Predictive modeling for metabolomics data
+#### 16.  Predictive modeling for metabolomics data
 
     [Katerina Kechris, Debashis Ghosh] 
     In progress.
 
-#### 16.  Web-based data analysis using MetaboAnalyst
+#### 17.  Web-based data analysis using MetaboAnalyst
     [Jasmine Chong and Jianguo Xia]
     In progress. Draft done.
 
-#### 17.  Genome-scale metabolic models and metabolomics
+#### 18.  Genome-scale metabolic models and metabolomics
     [Michael Witting]
     In progress.
 
-#### 18.  Pathway analysis for targeted and untargeted metabolomics, for users and for developers
+#### 19.  Pathway analysis for targeted and untargeted metabolomics, for users and for developers
     [Alla Karnovsky, Shuzhao Li]
     In progress. 
 
-#### 19.  Understanding metabolism via kinetic and flux models
+#### 20.  Understanding metabolism via kinetic and flux models
     [??]
 
 
@@ -122,7 +130,7 @@ Because these specific tools will keep evolving, it is as important to publish a
     [This section is more domain specific. Each chapter will need overview and perspectives. Some overview of precision medicine and disease epidemiology should be provided.]
 
 
-#### 20.  Challenges and opportunities of metabolomics in health related research
+#### 21.  Challenges and opportunities of metabolomics in health related research
     [group effort]
      relation to genome and exposome, 
      Reproducible data analysis, research ethics
@@ -130,27 +138,20 @@ Because these specific tools will keep evolving, it is as important to publish a
      Disease models
      ...
 
-
-#### 21. Putative identification of plant metabolites from high-throughput and high-resolution mass spectrometry metabolomics 
-
-    [Thomas Naake, Emmanuel Gaquere, Alisdair Fernie]
-    Received and revised.
-
-
 #### 22.  Application of metabolomics to cardiometabolic and renal disease
-    [Casey Rebholz, Eugene Rhee]
+    [Casey Rebholz, Eugene Rhee] (Johns Hopkins University, Massachusetts General Hospital)
     Received.
 
 #### 23. Pharmacometabolomics, drug mechanisms
-    [Anubhav Srivastava, Thomas Kralj and Darren Creek]
+    [Anubhav Srivastava, Thomas Kralj and Darren Creek] 
     "Using the IDEOM workflow to investigate mechanisms of drug action with metabolomics"
     In progress. 
 
 #### 24.  Analyzing metabolomics data for environmental health and exposome
-    [Yuping Cai, Ana Rosen Vollmar and Caroline H. Johnson]
+    [Yuping Cai, Ana Rosen Vollmar and Caroline H. Johnson] Yale School of Public Health
     Received.
 
 #### 25.  Integration of metabolomics in Systems biology
-    [Guangyan Zhou, Shuzhao Li, Jianguo Xia]
+    [Guangyan Zhou, Shuzhao Li, Jianguo Xia] McGill University
     In progress. Draft seen.
 
