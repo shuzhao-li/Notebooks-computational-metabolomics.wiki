@@ -1,11 +1,11 @@
-# Table of Content
-
 **Publisher**: Springer Nature
 
 **Series**: Methods in Molecular Biology
 
 **Title: Computational Methods and Data Analysis for Metabolomics**
 
+## The book is under editorial review at the publisher.
+**Supplemental website: https://metabolomics-data.github.io/**
  
 **Chapters**
 
