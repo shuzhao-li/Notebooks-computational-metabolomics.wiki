@@ -3,10 +3,12 @@
 **Series**: Methods in Molecular Biology
 
 **Title: Computational Methods and Data Analysis for Metabolomics**
+[_Springer_](https://www.springer.com/gp/book/9781071602386)
+[_Amazon_](https://www.amazon.com/Computational-Methods-Analysis-Metabolomics-Molecular/dp/1071602381/)
 
-## The book is under editorial review at the publisher.
+Final table of content at:
 **Supplemental website: https://metabolomics-data.github.io/**
- 
+
 **Chapters**
 
 
