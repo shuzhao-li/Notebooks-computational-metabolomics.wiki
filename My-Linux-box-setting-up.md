@@ -27,8 +27,13 @@ sudo apt install cookiecutter
 
 	https://github.com/audreyr/cookiecutter-pypackage
 
+**Virtual environment**
 
+sudo pip3 install virtualenv
 
+virtualenv env
+
+source env/bin/activate
 
 ## MSconvert docker
 
