@@ -35,6 +35,16 @@ virtualenv env
 
 source env/bin/activate
 
+A few libraries used for mummichog, for example:
+
+(env) $ pip install scipy matplotlib xlsxwriter
+
+(env) $ pip install networkx==1.10
+
+(env) $ deactivate
+
+
+
 ## MSconvert docker
 
 https://hub.docker.com/r/chambm/pwiz-skyline-i-agree-to-the-vendor-licenses
