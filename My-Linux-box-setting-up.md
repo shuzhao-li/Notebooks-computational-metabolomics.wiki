@@ -51,12 +51,15 @@ https://hub.docker.com/r/chambm/pwiz-skyline-i-agree-to-the-vendor-licenses
 
 ~ 4GB required on disk, Linux
 
-`
+
 shuzhao@X3:~/bulk$ ls HILICpos_batch11/ > filelist11.txt
+
 shuzhao@X3:~/bulk$ less filelist11.txt 
+
 shuzhao@X3:~/bulk$ mv filelist11.txt HILICpos_batch11/
+
 shuzhao@X3:~/bulk$ docker run -it --rm -e WINEDEBUG=-all -v //home/shuzhao/bulk/HILICpos_batch11:/data chambm/pwiz-skyline-i-agree-to-the-vendor-licenses wine msconvert -f /data/filelist11.txt
-`
+
 
 Compress to make files smaller
 
