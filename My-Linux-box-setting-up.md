@@ -75,7 +75,10 @@ shuzhao@X3:~/bulk$ docker run -it --rm -e WINEDEBUG=-all -v //home/shuzhao/bulk/
 
 [File sizes down to 10~15% as centroid data]
 
+**Of course MSconvert was written for MS Windows and easier to use there.**
 
+The new
+ThermoRawFileParser (https://github.com/compomics/ThermoRawFileParser) looks like to be platform neutral. I have yet to try it out.
 
 --------------
 
