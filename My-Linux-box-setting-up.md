@@ -43,9 +43,14 @@ A few libraries used for mummichog, for example:
 
 (env) $ deactivate
 
+## MS data conversion using ThermoRawFileParser (preferred)
+
+ThermoRawFileParser - https://github.com/compomics/ThermoRawFileParser 
+
+It's using Mono on Linux to run .Net, but very small overhead.
 
 
-## MSconvert docker
+## MS data conversion using MSconvert docker
 
 https://hub.docker.com/r/chambm/pwiz-skyline-i-agree-to-the-vendor-licenses
 
@@ -77,8 +82,7 @@ shuzhao@X3:~/bulk$ docker run -it --rm -e WINEDEBUG=-all -v //home/shuzhao/bulk/
 
 **Of course MSconvert was written for MS Windows and easier to use there.**
 
-The new
-ThermoRawFileParser (https://github.com/compomics/ThermoRawFileParser) looks like to be platform neutral. I have yet to try it out.
+
 
 --------------
 
