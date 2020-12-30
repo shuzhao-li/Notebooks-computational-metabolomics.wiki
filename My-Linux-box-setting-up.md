@@ -1,4 +1,9 @@
-This is using Mint Linux 19.x.
+`For setting up software development environment on Mac OS, please refer to:`
+`https://sourabhbajaj.com/mac-setup/`
+
+***
+
+[I was using Mint Linux 19.x; 20.x.]
 
 shuzhao@X3:~$ sudo apt install build-essential git 
 
