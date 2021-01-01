@@ -48,6 +48,21 @@ A few libraries used for mummichog, for example:
 
 (env) $ deactivate
 
+
+## R environment, XCMS and a few packages
+
+Refer to:
+https://cran.r-project.org/bin/linux/ubuntu/
+
+How to use secure APT key is listed near bottom of the above page, `Ubuntu archives on CRAN are signed with the key of “Michael Rutter"`.
+
+After R 4.0 is installed, other apt install packages can refer to my XCMS Docker file recipe:
+
+https://github.com/shuzhao-li/docker-metabolomics/blob/main/R/xcms/Dockerfile
+
+A few extra things are needed, e.g. libssl, as the Dockerfile builds on rocker and we are starting on Mint/Ubuntu here.
+
+
 ## MS data conversion using ThermoRawFileParser (preferred)
 
 ThermoRawFileParser - https://github.com/compomics/ThermoRawFileParser 
