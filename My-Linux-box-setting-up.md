@@ -25,6 +25,38 @@ A writing/publishing tool:
 sudo apt install pandoc
 
 
+## Install Docker 
+Example on Linux (Ubuntu/Mint), instructed as -
+
+https://docs.docker.com/install/linux/docker-ce/ubuntu/
+
+sudo apt-get install apt-transport-https ca-certificates curl gnupg-agent software-properties-common
+
+shuzhao@X3:~$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+OK
+
+`# focal is the corresponding Ubuntu version (20.04) on this computer`
+
+shuzhao@X3:~$ sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+
+shuzhao@X3:~$ sudo apt update
+
+shuzhao@X3:~$ sudo apt-get install docker-ce docker-ce-cli containerd.io
+
+Test Docker
+
+shuzhao@X3:~$ sudo docker run hello-world
+
+Add me to docker group, so I don't have to use sudo to run docker
+
+shuzhao@X3:~$ sudo groupadd docker
+
+shuzhao@X3:~$ sudo usermod -aG docker $USER
+
+shuzhao@X3:~$ newgrp docker
+
+
 ## Python3 dev environment
 sudo apt install python3-dev python3-venv
 
