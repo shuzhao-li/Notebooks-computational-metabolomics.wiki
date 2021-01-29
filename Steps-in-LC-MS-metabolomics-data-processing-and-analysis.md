@@ -1,7 +1,7 @@
 There are many software projects in computational metabolomics. Many have complex structures and some are excellent.
 As often in science, it is from difficult to impossible for a single project or single group to meet the ever evolving demand of technologies.
 
-Here, we try to define the major steps in mass spectrometry based metabolomics data processing and analysis, intended functions and goals.
+Here, we try to outline the major steps in mass spectrometry based metabolomics data processing and analysis, intended functions and goals.
 
 Detailed discussion on tools and technical considerations is at our repository on containers:
 
@@ -18,7 +18,12 @@ https://github.com/shuzhao-li/docker-metabolomics/wiki
 
 Conversion from Profile to Centroid data can be done by the above tools, or other tools e.g. MSnbase.
 
-### Peak picking 
+### Chromatographic peak detection 
+
+In LC-MS data, peaks are 3-D. People often refer "peak picking" to finding peaks in the m/z axis. When centroiding is performed on the data, it is collapsing each m/z peak into a single representative value, thus equivalent to "peak picking". 
+
+When working with centroid data, the peak detection will be mainly on the axis of retention time, i.e. chromatograms.
+
 
 ### Alignment and correspondence
 
